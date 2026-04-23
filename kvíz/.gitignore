@@ -1,0 +1,59 @@
+```gitignore
+# Build výsledky
+bin/
+obj/
+out/
+
+# Rider
+.idea/
+*.sln.iml
+
+# Uživatelská nastavení
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+
+# OS soubory
+.DS_Store
+Thumbs.db
+
+# NuGet
+*.nupkg
+*.snupkg
+packages/
+!packages/build/
+.nuget/
+
+# .NET
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Testy
+TestResults/
+*.trx
+*.coverage
+
+# Publish
+publish/
+
+# Resharper (Rider ho používá pod kapotou)
+_ReSharper*/
+*.DotSettings.user
+
+# dotnet tools
+.dotnet/
+
+# Env & secrets
+.env
+secrets.json
+appsettings.*.json
+!appsettings.json
+
+# Generované soubory
+Generated/
+```

@@ -1,0 +1,14 @@
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/bin/Debug/net10.0/kvíz
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/bin/Debug/net10.0/kvíz.deps.json
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/bin/Debug/net10.0/kvíz.runtimeconfig.json
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/bin/Debug/net10.0/kvíz.dll
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/bin/Debug/net10.0/kvíz.pdb
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/obj/Debug/net10.0/kvíz.GeneratedMSBuildEditorConfig.editorconfig
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/obj/Debug/net10.0/kvíz.AssemblyInfoInputs.cache
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/obj/Debug/net10.0/kvíz.AssemblyInfo.cs
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/obj/Debug/net10.0/kvíz.csproj.CoreCompileInputs.cache
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/obj/Debug/net10.0/kvíz.dll
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/obj/Debug/net10.0/refint/kvíz.dll
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/obj/Debug/net10.0/kvíz.pdb
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/obj/Debug/net10.0/kvíz.genruntimeconfig.cache
+/Users/fanyfucikova/RiderProjects/kvíz/kvíz/obj/Debug/net10.0/ref/kvíz.dll
